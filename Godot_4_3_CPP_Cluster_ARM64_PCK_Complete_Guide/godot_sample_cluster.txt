@@ -1,0 +1,12 @@
+/home/ubuntu/Documents/Telechips/subcore/godot
+
+./Godot_v4.4-stable_linux.x86_64     
+	--display-driver wayland     
+	--rendering-method gl_compatibility     
+	--rendering-driver opengl3     
+	--path     "$HOME/Documents/Telechips/subcore/godot/vehicle_cluster_cpp/project"
+
+
+
+source poky/oe-init-build-env build
+
