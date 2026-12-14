@@ -1,0 +1,6 @@
+PRODUCT_PACKAGES += \
+	libcurl \
+	android.hardware.gnss@2.0-service-airoha \
+	airoha.hardware.anld \
+	anld_user_config 
+	
