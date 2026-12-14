@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  @font-face {
+  font-family: octicons-link;
+  src: url(data:font/woff;charset=utf-8;base64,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) format('woff');
+}
+
+.markdown-body .octicon {
+  display: inline-block;
+  fill: currentColor;
+  vertical-align: text-bottom;
+}
+
+.markdown-body .anchor {
+  float: left;
+  line-height: 1;
+  margin-left: -20px;
+  padding-right: 4px;
+}
+
+.markdown-body .anchor:focus {
+  outline: none;
+}
+
+.markdown-body h1 .octicon-link,
+.markdown-body h2 .octicon-link,
+.markdown-body h3 .octicon-link,
+.markdown-body h4 .octicon-link,
+.markdown-body h5 .octicon-link,
+.markdown-body h6 .octicon-link {
+  color: #1b1f23;
+  vertical-align: middle;
+  visibility: hidden;
+}
+
+.markdown-body h1:hover .anchor,
+.markdown-body h2:hover .anchor,
+.markdown-body h3:hover .anchor,
+.markdown-body h4:hover .anchor,
+.markdown-body h5:hover .anchor,
+.markdown-body h6:hover .anchor {
+  text-decoration: none;
+}
+
+.markdown-body h1:hover .anchor .octicon-link,
+.markdown-body h2:hover .anchor .octicon-link,
+.markdown-body h3:hover .anchor .octicon-link,
+.markdown-body h4:hover .anchor .octicon-link,
+.markdown-body h5:hover .anchor .octicon-link,
+.markdown-body h6:hover .anchor .octicon-link {
+  visibility: visible;
+}
+
+.markdown-body {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  color: #24292e;
+  line-height: 1.5;
+  font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.markdown-body .pl-c {
+  color: #6a737d;
+}
+
+.markdown-body .pl-c1,
+.markdown-body .pl-s .pl-v {
+  color: #005cc5;
+}
+
+.markdown-body .pl-e,
+.markdown-body .pl-en {
+  color: #6f42c1;
+}
+
+.markdown-body .pl-s .pl-s1,
+.markdown-body .pl-smi {
+  color: #24292e;
+}
+
+.markdown-body .pl-ent {
+  color: #22863a;
+}
+
+.markdown-body .pl-k {
+  color: #d73a49;
+}
+
+.markdown-body .pl-pds,
+.markdown-body .pl-s,
+.markdown-body .pl-s .pl-pse .pl-s1,
+.markdown-body .pl-sr,
+.markdown-body .pl-sr .pl-cce,
+.markdown-body .pl-sr .pl-sra,
+.markdown-body .pl-sr .pl-sre {
+  color: #032f62;
+}
+
+.markdown-body .pl-smw,
+.markdown-body .pl-v {
+  color: #e36209;
+}
+
+.markdown-body .pl-bu {
+  color: #b31d28;
+}
+
+.markdown-body .pl-ii {
+  background-color: #b31d28;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2 {
+  background-color: #d73a49;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2:before {
+  content: "^M";
+}
+
+.markdown-body .pl-sr .pl-cce {
+  color: #22863a;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ml {
+  color: #735c0f;
+}
+
+.markdown-body .pl-mh,
+.markdown-body .pl-mh .pl-en,
+.markdown-body .pl-ms {
+  color: #005cc5;
+  font-weight: 700;
+}
+
+.markdown-body .pl-mi {
+  color: #24292e;
+  font-style: italic;
+}
+
+.markdown-body .pl-mb {
+  color: #24292e;
+  font-weight: 700;
+}
+
+.markdown-body .pl-md {
+  background-color: #ffeef0;
+  color: #b31d28;
+}
+
+.markdown-body .pl-mi1 {
+  background-color: #f0fff4;
+  color: #22863a;
+}
+
+.markdown-body .pl-mc {
+  background-color: #ffebda;
+  color: #e36209;
+}
+
+.markdown-body .pl-mi2 {
+  background-color: #005cc5;
+  color: #f6f8fa;
+}
+
+.markdown-body .pl-mdr {
+  color: #6f42c1;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ba {
+  color: #586069;
+}
+
+.markdown-body .pl-sg {
+  color: #959da5;
+}
+
+.markdown-body .pl-corl {
+  color: #032f62;
+  text-decoration: underline;
+}
+
+.markdown-body details {
+  display: block;
+}
+
+.markdown-body summary {
+  display: list-item;
+}
+
+.markdown-body a {
+  background-color: transparent;
+}
+
+.markdown-body a:active,
+.markdown-body a:hover {
+  outline-width: 0;
+}
+
+.markdown-body strong {
+  font-weight: inherit;
+  font-weight: bolder;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+  margin: .67em 0;
+}
+
+.markdown-body img {
+  border-style: none;
+}
+
+.markdown-body code,
+.markdown-body kbd,
+.markdown-body pre {
+  font-family: monospace,monospace;
+  font-size: 1em;
+}
+
+.markdown-body hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+.markdown-body input {
+  font: inherit;
+  margin: 0;
+}
+
+.markdown-body input {
+  overflow: visible;
+}
+
+.markdown-body [type=checkbox] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.markdown-body * {
+  box-sizing: border-box;
+}
+
+.markdown-body input {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.markdown-body a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+}
+
+.markdown-body hr {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #dfe2e5;
+  height: 0;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.markdown-body hr:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body hr:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.markdown-body td,
+.markdown-body th {
+  padding: 0;
+}
+
+.markdown-body details summary {
+  cursor: pointer;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body h1 {
+  font-size: 32px;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  font-weight: 600;
+}
+
+.markdown-body h2 {
+  font-size: 24px;
+}
+
+.markdown-body h3 {
+  font-size: 20px;
+}
+
+.markdown-body h3,
+.markdown-body h4 {
+  font-weight: 600;
+}
+
+.markdown-body h4 {
+  font-size: 16px;
+}
+
+.markdown-body h5 {
+  font-size: 14px;
+}
+
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+}
+
+.markdown-body h6 {
+  font-size: 12px;
+}
+
+.markdown-body p {
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.markdown-body blockquote {
+  margin: 0;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+.markdown-body ol ol,
+.markdown-body ul ol {
+  list-style-type: lower-roman;
+}
+
+.markdown-body ol ol ol,
+.markdown-body ol ul ol,
+.markdown-body ul ol ol,
+.markdown-body ul ul ol {
+  list-style-type: lower-alpha;
+}
+
+.markdown-body dd {
+  margin-left: 0;
+}
+
+.markdown-body code,
+.markdown-body pre {
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+}
+
+.markdown-body pre {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body input::-webkit-inner-spin-button,
+.markdown-body input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+.markdown-body .border {
+  border: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .border-0 {
+  border: 0!important;
+}
+
+.markdown-body .border-bottom {
+  border-bottom: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .rounded-1 {
+  border-radius: 3px!important;
+}
+
+.markdown-body .bg-white {
+  background-color: #fff!important;
+}
+
+.markdown-body .bg-gray-light {
+  background-color: #fafbfc!important;
+}
+
+.markdown-body .text-gray-light {
+  color: #6a737d!important;
+}
+
+.markdown-body .mb-0 {
+  margin-bottom: 0!important;
+}
+
+.markdown-body .my-2 {
+  margin-bottom: 8px!important;
+  margin-top: 8px!important;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .py-0 {
+  padding-bottom: 0!important;
+  padding-top: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .py-2 {
+  padding-bottom: 8px!important;
+  padding-top: 8px!important;
+}
+
+.markdown-body .pl-3,
+.markdown-body .px-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .px-3 {
+  padding-right: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .f6 {
+  font-size: 12px!important;
+}
+
+.markdown-body .lh-condensed {
+  line-height: 1.25!important;
+}
+
+.markdown-body .text-bold {
+  font-weight: 600!important;
+}
+
+.markdown-body:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body>:first-child {
+  margin-top: 0!important;
+}
+
+.markdown-body>:last-child {
+  margin-bottom: 0!important;
+}
+
+.markdown-body a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.markdown-body blockquote,
+.markdown-body dl,
+.markdown-body ol,
+.markdown-body p,
+.markdown-body pre,
+.markdown-body table,
+.markdown-body ul {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.markdown-body hr {
+  background-color: #e1e4e8;
+  border: 0;
+  height: .25em;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.markdown-body blockquote {
+  border-left: .25em solid #dfe2e5;
+  color: #6a737d;
+  padding: 0 1em;
+}
+
+.markdown-body blockquote>:first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote>:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #c6cbd1;
+  border-bottom-color: #959da5;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #959da5;
+  color: #444d56;
+  display: inline-block;
+  font-size: 11px;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  margin-top: 24px;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: .3em;
+}
+
+.markdown-body h2 {
+  font-size: 1.5em;
+}
+
+.markdown-body h3 {
+  font-size: 1.25em;
+}
+
+.markdown-body h4 {
+  font-size: 1em;
+}
+
+.markdown-body h5 {
+  font-size: .875em;
+}
+
+.markdown-body h6 {
+  color: #6a737d;
+  font-size: .85em;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  padding-left: 2em;
+}
+
+.markdown-body ol ol,
+.markdown-body ol ul,
+.markdown-body ul ol,
+.markdown-body ul ul {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body li {
+  word-wrap: break-all;
+}
+
+.markdown-body li>p {
+  margin-top: 16px;
+}
+
+.markdown-body li+li {
+  margin-top: .25em;
+}
+
+.markdown-body dl {
+  padding: 0;
+}
+
+.markdown-body dl dt {
+  font-size: 1em;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.markdown-body dl dd {
+  margin-bottom: 16px;
+  padding: 0 16px;
+}
+
+.markdown-body table {
+  display: block;
+  overflow: auto;
+  width: 100%;
+}
+
+.markdown-body table th {
+  font-weight: 600;
+}
+
+.markdown-body table td,
+.markdown-body table th {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+}
+
+.markdown-body table tr {
+  background-color: #fff;
+  border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background-color: #f6f8fa;
+}
+
+.markdown-body img {
+  background-color: #fff;
+  box-sizing: content-box;
+  max-width: 100%;
+}
+
+.markdown-body img[align=right] {
+  padding-left: 20px;
+}
+
+.markdown-body img[align=left] {
+  padding-right: 20px;
+}
+
+.markdown-body code {
+  background-color: rgba(27,31,35,.05);
+  border-radius: 3px;
+  font-size: 85%;
+  margin: 0;
+  padding: .2em .4em;
+}
+
+.markdown-body pre {
+  word-wrap: normal;
+}
+
+.markdown-body pre>code {
+  background: transparent;
+  border: 0;
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+  white-space: pre;
+  word-break: normal;
+}
+
+.markdown-body .highlight {
+  margin-bottom: 16px;
+}
+
+.markdown-body .highlight pre {
+  margin-bottom: 0;
+  word-break: normal;
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  background-color: #f6f8fa;
+  border-radius: 3px;
+  font-size: 85%;
+  line-height: 1.45;
+  overflow: auto;
+  padding: 16px;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  border: 0;
+  display: inline;
+  line-height: inherit;
+  margin: 0;
+  max-width: auto;
+  overflow: visible;
+  padding: 0;
+  word-wrap: normal;
+}
+
+.markdown-body .commit-tease-sha {
+  color: #444d56;
+  display: inline-block;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 90%;
+}
+
+.markdown-body .blob-wrapper {
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown-body .blob-wrapper-embedded {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.markdown-body .blob-num {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  color: rgba(27,31,35,.3);
+  cursor: pointer;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  line-height: 20px;
+  min-width: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: right;
+  user-select: none;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.markdown-body .blob-num:hover {
+  color: rgba(27,31,35,.6);
+}
+
+.markdown-body .blob-num:before {
+  content: attr(data-line-number);
+}
+
+.markdown-body .blob-code {
+  line-height: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  vertical-align: top;
+}
+
+.markdown-body .blob-code-inner {
+  color: #24292e;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  overflow: visible;
+  white-space: pre;
+  word-wrap: normal;
+}
+
+.markdown-body .pl-token.active,
+.markdown-body .pl-token:hover {
+  background: #ffea7f;
+  cursor: pointer;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #d1d5da;
+  border-bottom-color: #c6cbd1;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #c6cbd1;
+  color: #444d56;
+  display: inline-block;
+  font: 11px SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body :checked+.radio-label {
+  border-color: #0366d6;
+  position: relative;
+  z-index: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="1"] {
+  -moz-tab-size: 1;
+  tab-size: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="2"] {
+  -moz-tab-size: 2;
+  tab-size: 2;
+}
+
+.markdown-body .tab-size[data-tab-size="3"] {
+  -moz-tab-size: 3;
+  tab-size: 3;
+}
+
+.markdown-body .tab-size[data-tab-size="4"] {
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+.markdown-body .tab-size[data-tab-size="5"] {
+  -moz-tab-size: 5;
+  tab-size: 5;
+}
+
+.markdown-body .tab-size[data-tab-size="6"] {
+  -moz-tab-size: 6;
+  tab-size: 6;
+}
+
+.markdown-body .tab-size[data-tab-size="7"] {
+  -moz-tab-size: 7;
+  tab-size: 7;
+}
+
+.markdown-body .tab-size[data-tab-size="8"] {
+  -moz-tab-size: 8;
+  tab-size: 8;
+}
+
+.markdown-body .tab-size[data-tab-size="9"] {
+  -moz-tab-size: 9;
+  tab-size: 9;
+}
+
+.markdown-body .tab-size[data-tab-size="10"] {
+  -moz-tab-size: 10;
+  tab-size: 10;
+}
+
+.markdown-body .tab-size[data-tab-size="11"] {
+  -moz-tab-size: 11;
+  tab-size: 11;
+}
+
+.markdown-body .tab-size[data-tab-size="12"] {
+  -moz-tab-size: 12;
+  tab-size: 12;
+}
+
+.markdown-body .task-list-item {
+  list-style-type: none;
+}
+
+.markdown-body .task-list-item+.task-list-item {
+  margin-top: 3px;
+}
+
+.markdown-body .task-list-item input {
+  margin: 0 .2em .25em -1.6em;
+  vertical-align: middle;
+}
+
+.markdown-body hr {
+  border-bottom-color: #eee;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .pl-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .pl-7 {
+  padding-left: 48px!important;
+}
+
+.markdown-body .pl-8 {
+  padding-left: 64px!important;
+}
+
+.markdown-body .pl-9 {
+  padding-left: 80px!important;
+}
+
+.markdown-body .pl-10 {
+  padding-left: 96px!important;
+}
+
+.markdown-body .pl-11 {
+  padding-left: 112px!important;
+}
+
+.markdown-body .pl-12 {
+  padding-left: 128px!important;
+}
+
+/*# sourceURL=webpack://./node_modules/github-markdown-css/github-markdown.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9naXRodWItbWFya2Rvd24tY3NzL2dpdGh1Yi1tYXJrZG93bi5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRSwwQkFBMEI7RUFDMUIsMkRBQXF0RTtBQUN2dEU7O0FBRUE7RUFDRSxxQkFBcUI7RUFDckIsa0JBQWtCO0VBQ2xCLDJCQUEyQjtBQUM3Qjs7QUFFQTtFQUNFLFdBQVc7RUFDWCxjQUFjO0VBQ2Qsa0JBQWtCO0VBQ2xCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLGFBQWE7QUFDZjs7QUFFQTs7Ozs7O0VBTUUsY0FBYztFQUNkLHNCQUFzQjtFQUN0QixrQkFBa0I7QUFDcEI7O0FBRUE7Ozs7OztFQU1FLHFCQUFxQjtBQUN2Qjs7QUFFQTs7Ozs7O0VBTUUsbUJBQW1CO0FBQ3JCOztBQUVBO0VBQ0UsMEJBQTBCO0VBQzFCLDhCQUE4QjtFQUM5QixjQUFjO0VBQ2QsZ0JBQWdCO0VBQ2hCLGtJQUFrSTtFQUNsSSxlQUFlO0VBQ2YsZ0JBQWdCO0VBQ2hCLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTs7RUFFRSxjQUFjO0FBQ2hCOztBQUVBOztFQUVFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSxjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTs7Ozs7OztFQU9FLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSx5QkFBeUI7RUFDekIsY0FBYztBQUNoQjs7QUFFQTtFQUNFLHlCQUF5QjtFQUN6QixjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsYUFBYTtBQUNmOztBQUVBO0VBQ0UsY0FBYztFQUNkLGdCQUFnQjtBQUNsQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7OztFQUdFLGNBQWM7RUFDZCxnQkFBZ0I7QUFDbEI7O0FBRUE7RUFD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 */
+  </style>
+  <style>
+  /**
+ * prism.js default theme for JavaScript, CSS and HTML
+ * Based on dabblet (http://dabblet.com)
+ * @author Lea Verou
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+	color: black;
+	background: none;
+	text-shadow: 0 1px white;
+	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+	font-size: 1em;
+	text-align: left;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	word-wrap: normal;
+	line-height: 1.5;
+
+	-moz-tab-size: 4;
+	-o-tab-size: 4;
+	tab-size: 4;
+
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+}
+
+pre[class*="language-"]::-moz-selection, pre[class*="language-"] ::-moz-selection,
+code[class*="language-"]::-moz-selection, code[class*="language-"] ::-moz-selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+pre[class*="language-"]::selection, pre[class*="language-"] ::selection,
+code[class*="language-"]::selection, code[class*="language-"] ::selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+@media print {
+	code[class*="language-"],
+	pre[class*="language-"] {
+		text-shadow: none;
+	}
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+	padding: 1em;
+	margin: .5em 0;
+	overflow: auto;
+}
+
+:not(pre) > code[class*="language-"],
+pre[class*="language-"] {
+	background: #f5f2f0;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+	padding: .1em;
+	border-radius: .3em;
+	white-space: normal;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: slategray;
+}
+
+.token.punctuation {
+	color: #999;
+}
+
+.token.namespace {
+	opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+	color: #905;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+	color: #690;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+	color: #9a6e3a;
+	/* This background color was intended by the author of this theme. */
+	background: hsla(0, 0%, 100%, .5);
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+	color: #07a;
+}
+
+.token.function,
+.token.class-name {
+	color: #DD4A68;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+	color: #e90;
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+.token.italic {
+	font-style: italic;
+}
+
+.token.entity {
+	cursor: help;
+}
+
+/*# sourceURL=webpack://./node_modules/prismjs/themes/prism.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9wcmlzbWpzL3RoZW1lcy9wcmlzbS5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7Ozs7RUFJRTs7QUFFRjs7Q0FFQyxZQUFZO0NBQ1osZ0JBQWdCO0NBQ2hCLHdCQUF3QjtDQUN4QixzRUFBc0U7Q0FDdEUsY0FBYztDQUNkLGdCQUFnQjtDQUNoQixnQkFBZ0I7Q0FDaEIsb0JBQW9CO0NBQ3BCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsZ0JBQWdCOztDQUVoQixnQkFBZ0I7Q0FDaEIsY0FBYztDQUNkLFdBQVc7O0NBRVgscUJBQXFCO0NBQ3JCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsYUFBYTtBQUNkOztBQUVBOztDQUVDLGlCQUFpQjtDQUNqQixtQkFBbUI7QUFDcEI7O0FBRUE7O0NBRUMsaUJBQWlCO0NBQ2pCLG1CQUFtQjtBQUNwQjs7QUFFQTtDQUNDOztFQUVDLGlCQUFpQjtDQUNsQjtBQUNEOztBQUVBLGdCQUFnQjtBQUNoQjtDQUNDLFlBQVk7Q0FDWixjQUFjO0NBQ2QsY0FBYztBQUNmOztBQUVBOztDQUVDLG1CQUFtQjtBQUNwQjs7QUFFQSxnQkFBZ0I7QUFDaEI7Q0FDQyxhQUFhO0NBQ2IsbUJBQW1CO0NBQ25CLG1CQUFtQjtBQUNwQjs7QUFFQTs7OztDQUlDLGdCQUFnQjtBQUNqQjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTs7Ozs7OztDQU9DLFdBQVc7QUFDWjs7QUFFQTs7Ozs7O0NBTUMsV0FBVztBQUNaOztBQUVBOzs7OztDQUtDLGNBQWM7Q0FDZCxvRUFBb0U7Q0FDcEUsaUNBQWlDO0FBQ2xDOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsY0FBYztBQUNmOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsaUJBQWlCO0FBQ2xCO0FBQ0E7Q0FDQyxrQkFBa0I7QUFDbkI7O0FBRUE7Q0FDQyxZQUFZO0FBQ2IiLCJzb3VyY2VSb290IjoiIn0= */
+  </style>
+  <style>
+  
+  </style>
+  <style>
+    .markdown-body {
+      font-family: -apple-system,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;
+      box-sizing: border-box;
+      min-width: 200px;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 45px;
+    }
+
+    @media not print {
+      .markdown-body {
+        padding: 45px;
+      }
+
+      @media (max-width: 767px) {
+        .markdown-body {
+          padding: 15px;
+        }
+      }
+    }
+
+    .hf-container {
+      color: #24292e;
+      line-height: 1.3;
+    }
+
+    .markdown-body .highlight pre,
+    .markdown-body pre {
+      white-space: pre-wrap;
+    }
+    .markdown-body table {
+      display: table;
+    }
+    .markdown-body img[data-align="center"] {
+      display: block;
+      margin: 0 auto;
+    }
+    .markdown-body img[data-align="right"] {
+      display: block;
+      margin: 0 0 0 auto;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body li > [type=checkbox] {
+      margin: 0 0 0 -1.3em;
+    }
+    .markdown-body input[type="checkbox"] ~ p {
+      margin-top: 0;
+      display: inline-block;
+    }
+    .markdown-body ol ol,
+    .markdown-body ul ol {
+      list-style-type: decimal;
+    }
+    .markdown-body ol ol ol,
+    .markdown-body ol ul ol,
+    .markdown-body ul ol ol,
+    .markdown-body ul ul ol {
+      list-style-type: decimal;
+    }
+  </style>
+  <style>.markdown-body a.footnote-ref {
+  text-decoration: none;
+}
+
+.footnotes {
+  font-size: .85em;
+  opacity: .8;
+}
+
+.footnotes li[role="doc-endnote"] {
+  position: relative;
+}
+
+.footnotes .footnote-back {
+  position: absolute;
+  font-family: initial;
+  top: .2em;
+  right: 1em;
+  text-decoration: none;
+}
+
+.inline-math.invalid,
+.multiple-math.invalid {
+  color: rgb(255, 105, 105);
+}
+
+.toc-container {
+  width: 100%;
+}
+
+.toc-container .toc-title {
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+
+.toc-container li,
+.toc-container ul,
+.toc-container ul li {
+  list-style: none !important;
+}
+
+.toc-container > ul {
+  padding-left: 0;
+}
+
+.toc-container ul li span {
+  display : flex;
+}
+
+.toc-container ul li span a {
+  color: inherit;
+  text-decoration: none;
+}
+.toc-container ul li span a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.toc-container ul li span span.dots {
+  flex: 1;
+  height: 0.65em;
+  margin: 0 10px;
+  border-bottom: 2px dotted black;
+}
+
+/*# sourceURL=webpack://./src/muya/lib/assets/styles/exportStyle.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9tdXlhL2xpYi9hc3NldHMvc3R5bGVzL2V4cG9ydFN0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixXQUFXO0FBQ2I7O0FBRUE7RUFDRSxrQkFBa0I7QUFDcEI7O0FBRUE7RUFDRSxrQkFBa0I7RUFDbEIsb0JBQW9CO0VBQ3BCLFNBQVM7RUFDVCxVQUFVO0VBQ1YscUJBQXFCO0FBQ3ZCOztBQUVBOztFQUVFLHlCQUF5QjtBQUMzQjs7QUFFQTtFQUNFLFdBQVc7QUFDYjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixnQkFBZ0I7RUFDaEIsZ0JBQWdCO0FBQ2xCOztBQUVBOzs7RUFHRSwyQkFBMkI7QUFDN0I7O0FBRUE7RUFDRSxlQUFlO0FBQ2pCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7QUFDQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7O0FBRUE7RUFDRSxPQUFPO0VBQ1AsY0FBYztFQUNkLGNBQWM7RUFDZCwrQkFBK0I7QUFDakMiLCJzb3VyY2VSb290IjoiIn0= */</style>
+  <style>.markdown-body{}pre.front-matter{display:none!important;}</style>
+</head>
+<body>
+  <article class="markdown-body"><h2 class="atx" id="android--ag3335-porting-guide-date-20250325">Android + AG3335 Porting Guide (Date: 20250325)</h2>
+<div class="toc-container"><p class="toc-title">Table of Contents</p><ul class="toc-list"><li><span><a class="toc-h2" href="#android--ag3335-porting-guide-date-20250325">Android + AG3335 Porting Guide (Date: 20250325)</a><span class="dots"></span></span><ul><li><span><a class="toc-h3" href="#architecture">Architecture</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#release-folder-structure">Release Folder Structure</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#pins-of-gps-chip">Pins of GPS Chip</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#behavior-of-gps-wakeup-host-pin">Behavior of GPS Wakeup Host Pin</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#porting-tutorial">Porting Tutorial</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#merge-code-to-aosp">Merge code to aosp</a><span class="dots"></span></span><ul><li><span><a class="toc-h5" href="#put-folders-under-double-quotevendordouble-quote-into-dollarandroid_sdkvendor">Put folders under "vendor" into ${ANDROID_SDK}/vendor</a><span class="dots"></span></span></li><li><span><a class="toc-h5" href="#add-double-quotedeviceairohacommonsepolicydouble-quote-in-android-sepolicy-path">Add "device/airoha/common/sepolicy" in Android Sepolicy Path.</a><span class="dots"></span></span></li><li><span><a class="toc-h5" href="#add-the-following-code-in-product-makefiles">Add the following code in Product Makefiles</a><span class="dots"></span></span></li><li><span><a class="toc-h5" href="#config-tty-nameonly-for-uart-in-both-xml-files">Config TTY Name(Only For UART) in both xml files.</a><span class="dots"></span></span></li><li><span><a class="toc-h5" href="#implement-your-own-gpio-control-function-in-the-following-wrapper">Implement your own GPIO-Control Function in the following wrapper</a><span class="dots"></span></span></li></ul></li></ul></li><li><span><a class="toc-h3" href="#debug-tutorial">Debug Tutorial</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#use-powergps">Use PowerGPS</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#capture-anld-log">Capture ANLD Log</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#check-nmea-output">Check nmea output</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#get-location">Get Location</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#factory-test-command">Factory Test Command</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#preparation">Preparation</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#send-pair-command">Send PAIR Command</a><span class="dots"></span></span><ul><li><span><a class="toc-h5" href="#data-format">Data Format</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h4" href="#send-panl-command">Send PANL Command</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#anld-gps-operation-flow">ANLD GPS Operation Flow</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#transportation-layer-compatibility">Transportation Layer Compatibility</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#host-download-firmware-demo">Host Download Firmware Demo</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#elpo-aiding">ELPO Aiding</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#how-epo-files-are-updated">How EPO Files Are Updated</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#configure-elpo-download-parameters">Configure ELPO Download Parameters</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#configure-the-elpo-url">Configure the ELPO URL</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#configuration">Configuration</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#config-xml-without-build">Config xml without build</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#communication-driver">Communication Driver</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#select-driver">Select Driver</a><span class="dots"></span></span></li><li><span><a class="toc-h4" href="#spi-driver">SPI Driver</a><span class="dots"></span></span><ul><li><span><a class="toc-h5" href="#spi-read">SPI Read</a><span class="dots"></span></span></li><li><span><a class="toc-h5" href="#spi-write">SPI Write</a><span class="dots"></span></span></li></ul></li></ul></li><li><span><a class="toc-h3" href="#build-gps-firmware-to-image">Build GPS Firmware to Image</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#file-list">File List</a><span class="dots"></span></span></li></ul></li><li><span><a class="toc-h3" href="#low-baudrate-support">Low Baudrate Support</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#airoha-extgnss-interface">Airoha ExtGnss Interface</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#notice">Notice</a><span class="dots"></span></span></li><li><span><a class="toc-h3" href="#faq">FAQ</a><span class="dots"></span></span><ul><li><span><a class="toc-h4" href="#cansingle-quotet-find-import-double-quoteandroidsoongetcdouble-quote">can't find import: "android/soong/etc"</a><span class="dots"></span></span></li></ul></li></ul></li></ul></div><div style="page-break-after: always;"></div>
+
+<h3 class="atx" id="architecture">Architecture</h3>
+<p><img alt="architecture" src="doc/architecture.png"></p>
+<div style="page-break-after: always;"></div>
+
+<h3 class="atx" id="release-folder-structure">Release Folder Structure</h3>
+<pre><code class="fenced-code-block">Y:.
+├─vendor
+│  └─airoha
+│      ├─daemon
+│      │  └─anld
+│      ├─common
+│      └─hardware
+│          └─interfaces
+│              └─gnss
+└─device
+    └─airoha
+        └─common
+            └─sepolicy</code></pre>
+<div style="page-break-after: always;"></div>
+
+<h3 class="atx" id="pins-of-gps-chip">Pins of GPS Chip</h3>
+<table>
+<thead>
+<tr>
+<th>Pin Name</th>
+<th>Usage</th>
+<th>ANLD Ready</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chip Enable/Reset_B</td>
+<td>Power on/off GPS Chip</td>
+<td>√</td>
+</tr>
+<tr>
+<td>Host Wakeup GPS Pin <sup>1</sup></td>
+<td>Host use this pin to wakeup GPS Chip</td>
+<td>√</td>
+</tr>
+<tr>
+<td>GPS Wakeup Host Pin <sup>2</sup></td>
+<td>3335 use this pin to wakeup host</td>
+<td>√</td>
+</tr>
+</tbody></table>
+<p><sup>1</sup> This pin is not necessary when use SPI, because slave SPI driver has ability to wakeup CM4.</p>
+<p><sup>2</sup> For testing, we assume that the android board will <strong>NOT</strong> enter sleep mode.
+<strong>If use SPI for data communication, this pin should be use to listen for an interrupt from slave</strong></p>
+<h4 class="atx" id="behavior-of-gps-wakeup-host-pin">Behavior of GPS Wakeup Host Pin</h4>
+<p>Every time the GPS wakes up the AP, ANLD will keep the GPS powered on for 2 minutes.</p>
+<p><img alt="gps_wakeup_host_flow" src="doc/GPS_WAKEUP_HOST.png"></p>
+<h3 class="atx" id="porting-tutorial">Porting Tutorial</h3>
+<h4 class="atx" id="merge-code-to-aosp">Merge code to aosp</h4>
+<h5 class="atx" id="put-folders-under-andquotvendorandquot-into-dollarandroid_sdkvendor">Put folders under "vendor" into ${ANDROID_SDK}/vendor</h5>
+<p>This folder contains the core implementation of the Android GNSS driver.</p>
+<h5 class="atx" id="add-andquotdeviceairohacommonsepolicyandquot-in-android-sepolicy-path">Add "device/airoha/common/sepolicy" in Android Sepolicy Path.</h5>
+<p>Those *.te and _contexts files define a series of permissions for each normal file, device node, etc. Therefore, developers need to label the platform-specific items with the correct names.</p>
+<p>For example, in&nbsp;<code>file_contexts</code>, we label&nbsp;<code>/dev/ttyUSB0</code>&nbsp;as&nbsp;<code>airoha_mock_gps</code>, because we use this device node to communicate with GPS chip.</p>
+<pre><code class="fenced-code-block">/dev/ttyUSB0         u:object_r:airoha_mock_gps:s0
+/dev/spidev1.0       u:object_r:airoha_gps_spi:s0  </code></pre>
+<p>TThe serial name varies from platform to platform (such as&nbsp;<code>/dev/ttyS1</code>). So remember to&nbsp;<strong>replace</strong><code>/dev/ttyUSB0</code>&nbsp;with the platform-defined serial name.</p>
+<h5 class="atx" id="add-the-following-code-in-product-makefiles">Add the following code in Product Makefiles</h5>
+<p><strong>For Android 14+, change to <u>android.hardware.gnss-service.airoha</u></strong></p>
+<p>For platforms that use HIDL, the names can be found as follows.</p>
+<table>
+<thead>
+<tr>
+<th>HAL Name</th>
+<th>Daemon Name</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>HIDL1.0</td>
+<td><code>android.hardware.gnss@1.0-service-airoha</code></td>
+</tr>
+<tr>
+<td>HIDL1.1</td>
+<td><code>android.hardware.gnss@1.1-service-airoha</code></td>
+</tr>
+<tr>
+<td>HIDL2.0</td>
+<td><code>android.hardware.gnss@2.0-service-airoha</code></td>
+</tr>
+<tr>
+<td>HIDL2.1</td>
+<td><code>android.hardware.gnss@2.1-service-airoha</code></td>
+</tr>
+</tbody></table>
+<pre><code class="fenced-code-block">PRODUCT_PACKAGES += \
+    libcurl \
+    android.hardware.gnss@2.0-service-airoha \ &lt;== daemon name
+    airoha.hardware.anld</code></pre>
+<p>For Android HIDL 1.0, we use Android.mk as build script. So .xml file need to be included separately.</p>
+<pre><code class="fenced-code-block language-makefile"><span class="token comment"># Add in product .mk file</span>
+GNSS_1_0_PATH <span class="token operator">=</span> vendor/airoha/hardware/interfaces/gnss/1.0/default/
+DEVICE_MANIFEST_FILE <span class="token operator">+=</span> <span class="token variable">$</span><span class="token punctuation">(</span>GNSS_1_0_PATH<span class="token punctuation">)</span>/android.hardware.gnss<span class="token operator">@</span>1.0-service-airoha.xml</code></pre>
+<h5 class="atx" id="config-tty-nameonly-for-uart-in-both-xml-files">Config TTY Name(Only For UART) in both xml files.</h5>
+<pre><code class="fenced-code-block">// anld_user_setting.xml
+    &lt;uart&gt;
+      &lt;name&gt;/dev/ttyUSB0&lt;/name&gt;
+      &lt;!-- Uart Flow Control: none/software/hardware --&gt;
+      &lt;flow_control&gt;software&lt;/flow_control&gt;
+    &lt;/uart&gt;
+
+// anld_user_setting_factory.xml
+    &lt;uart&gt;
+      &lt;name&gt;/dev/ttyUSB0&lt;/name&gt;
+      &lt;!-- Uart Flow Control: none/software/hardware --&gt;
+      &lt;flow_control&gt;software&lt;/flow_control&gt;
+    &lt;/uart&gt;</code></pre>
+<blockquote>
+<p>If you want to communicate with AG3335 through SPI or I2C, you need to implement a port driver.</p>
+</blockquote>
+<h5 class="atx" id="implement-your-own-gpio-control-function-in-the-following-wrapper">Implement your own GPIO-Control Function in the following wrapper</h5>
+<p>Unlike UART, the ways to initial GPIO are different in different platform. It's better for developers to implement GPIO control function base on their specific platform.</p>
+<p><u>${SDK_PATH}\vendor\airoha\daemon\anld\driver\gpio\GPIOControl.cpp</u></p>
+<pre><code class="fenced-code-block language-C">void portPowerOnChip();              // Must Be Implemented
+void portPowerOffChip();          // Must Be Implemented
+void portGenerateInterrupt();    
+void portGnerateInterruptLow();   // Must Be Implemented
+void portGenerateInterruptHigh(); // Must Be Implemented</code></pre>
+<p>PortGnerateInterruptLow() and portGenerateInterruptHigh() control the same gpio(<strong>HOST_WAKEUP_GPS_PIN</strong>), but output different value.</p>
+<p>The <strong>HOST</strong> platform is different, so You need to modify the original flow and implement GPIO control according to your platform .</p>
+<p>And there is also a simple driver provided in <code>kernel/driver/airoha/</code>. After merged, it will show a special device node named “/dev/airoha_gps” which allow code in user space to access it.</p>
+<blockquote>
+<p>There might be a confusion about the pin named chip_ldo_gpio because you cannot find it in our reference design. Actually, this pin is just used to control the power of our EVK. In the customer's design, the code controlling this pin will be replace with the code that actually control the power of GPS chip.</p>
+</blockquote>
+<h3 class="atx" id="debug-tutorial">Debug Tutorial</h3>
+<h4 class="atx" id="use-powergps">Use PowerGPS</h4>
+<p>ANLD supports viewing nmea and satellite in PowerGPS</p>
+<p>PowerGPS defaultly will connecting 127.0.0.1:127.0.0.1, acting as <strong>client</strong>.</p>
+<p><img alt="image-20210329135705843" src="doc/powergps_setting.png"></p>
+<p>So developers need to forware the Windows TCP to Android TCP.</p>
+<p>adb forward tcp:7005 tcp:21121  ==&gt; forward windows tcp port 7005 to android tcp port 21121</p>
+<p><strong>21121</strong> is the tcp port configured in anld_user_setting.xml</p>
+<p>Click “Connect” and open gps app in android, NMEA sentences will be redirect to PowerGPS.</p>
+<h4 class="atx" id="capture-anld-log">Capture ANLD Log</h4>
+<p>Developers can use <u>adb logcat</u> to capture anld log.</p>
+<p>Currently the Log Level is set to Debug.</p>
+<h4 class="atx" id="check-nmea-output">Check nmea output</h4>
+<ol>
+<li><p>Register Nmea listener at app layer, and you can get the nmea.</p>
+</li>
+<li><p>Use 3-party APK.</p>
+</li>
+</ol>
+<h4 class="atx" id="get-location">Get Location</h4>
+<p>ANLD will update location to framework through HIDL, and user could use APP to get location.</p>
+<h3 class="atx" id="factory-test-command">Factory Test Command</h3>
+<h4 class="atx" id="preparation">Preparation</h4>
+<p>There is a socket bind at <strong>0.0.0.0:3335</strong> which permit user to send PAIR command to 3335 and get response. The following steps can help connect to anld through a PC or smartphone.</p>
+<ol>
+<li><p>Connect to ANLD.</p>
+<p>a. Make sure that both  your smartphone/PC and Android board have connected to the same Wi-Fi.</p>
+<p>b. Or Connect 127.0.0.:3335 if your program is onboard.</p>
+</li>
+<li><p>Use <code>ifconfig​</code> to get the ip address of Android Board, such as 192.168.0.3</p>
+</li>
+<li><p>Install a TCP software in smartphone/PC and connect 192.168.0.3:3335</p>
+</li>
+<li><p>send <code>PANL001</code> , and check whether you get the version information as response.</p>
+</li>
+</ol>
+<p><strong>It should be noted that exposing a port at 0.0.0.0 is not safe, so please NEVER enable it in config file unless in factory test.</strong></p>
+<h4 class="atx" id="send-pair-command">Send PAIR Command</h4>
+<h5 class="atx" id="data-format">Data Format</h5>
+<p>For PAIR command, please reference to Airoha_IoT_SDK_for_{CHIP}_API_Reference_Manual.html</p>
+<p><img alt="pair_format" src="./doc/pair_format.png"></p>
+<p>User does not need send Preamble and Checksum. However,  a <strong>Function Response Field</strong> must be appended to the origin DataField.</p>
+<table>
+<thead>
+<tr>
+<th>Tracker ID</th>
+<th>PktType</th>
+<th>Datafiled</th>
+<th>Func Response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PAIR</td>
+<td></td>
+<td></td>
+<td>0，1，2</td>
+</tr>
+</tbody></table>
+<p>Func Response：</p>
+<p>0：No need response</p>
+<p>1：add response listener</p>
+<p>2：remove response listener</p>
+<p>There is a CW Test example as below.</p>
+<p><img alt="cw_test" src="doc/cw_test.png"></p>
+<h4 class="atx" id="send-panl-command">Send PANL Command</h4>
+<p>PANL Command is another type of debug command, which let user can directly do gnss start or gnss stop without Android framework.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Usage</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PANL001</td>
+<td>Test Command</td>
+<td>ANLD Version</td>
+</tr>
+<tr>
+<td>PANL002</td>
+<td>Open Gnss</td>
+<td>Command OK, and GPS DSP Start</td>
+</tr>
+<tr>
+<td>PANL003</td>
+<td>Close Gnss</td>
+<td>Command OK, and GSP DSP Stop</td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="anld-gps-operation-flow">ANLD GPS Operation Flow</h3>
+<p><img alt="" src="doc/GPS_OP.png"></p>
+<h3 class="atx" id="transportation-layer-compatibility">Transportation Layer Compatibility</h3>
+<p>The table below shows the transportation methods supported by ANLD.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>UART</th>
+<th>SPI</th>
+<th>I2C</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AG3335</td>
+<td>√</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>AG3352</td>
+<td>√</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>AG3365</td>
+<td>√</td>
+<td>√</td>
+<td></td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="host-download-firmware-demo">Host Download Firmware Demo</h3>
+<p>Defaultly, ANLD will trigger download process when boot, except that the previous download process is successful.</p>
+<p>For the bin files needed by the download manager, please refer to&nbsp;<a href="#build-gps-firmware-to-image">Build GPS Firmware</a>.</p>
+<h3 class="atx" id="elpo-aiding">ELPO Aiding</h3>
+<p>To shorten the TTFF, ANLD automatically provides ELPO and UTC aiding data to the GPS chip when it receives an aiding request from the chip.</p>
+<h4 class="atx" id="how-epo-files-are-updated">How EPO Files Are Updated</h4>
+<ol>
+<li><strong>ANLD</strong> triggers a download request for three-day ELPO files one minute after boot.<ol>
+<li>If the download succeeds, the ELPO files are updated after one day.</li>
+<li>If the download fails, the ELPO files are updated after 20 minutes.</li>
+</ol>
+</li>
+<li>Whenever the GPS starts, ANLD triggers a download request for ELPO files if the existing files are invalid.</li>
+</ol>
+<h4 class="atx" id="configure-elpo-download-parameters">Configure ELPO Download Parameters</h4>
+<p>Configure the <strong>vendorID</strong>, <strong>ProjectID</strong>, and <strong>DeviceID</strong> in the XML file.</p>
+<h4 class="atx" id="configure-the-elpo-url">Configure the ELPO URL</h4>
+<blockquote>
+<p><strong>Important:</strong> Before creating a final release, developers must set their own ELPO URL in <code>platform_event.h</code>.</p>
+</blockquote>
+<p>For example, update <code>PLATFORM_EPO_URL_PATTERN</code> with the project-specific ELPO server address. Keep the four <code>%s</code> placeholders unchanged because ANLD uses them for the file name, vendor ID, project ID, and device ID.</p>
+<pre><code class="fenced-code-block language-cpp"><span class="token macro property"><span class="token directive-hash">#</span><span class="token directive keyword">define</span> <span class="token macro-name">PLATFORM_EPO_URL_PATTERN</span> <span class="token punctuation">\</span>
+    <span class="token string">"https://elpo.example.com/%s?vendor=%s&amp;project=%s&amp;device_id=%s"</span></span></code></pre>
+<h3 class="atx" id="configuration">Configuration</h3>
+<p>Developers can config some item in anld_user_setting.xml instead of modify the source code.</p>
+<p>xml path: ${SDK_PATH}\vendor\airoha\daemon\anld\anld_user_setting.xml</p>
+<p>Android AOSP: ${ROOT}\vendor\etc\airoha_config\anld_user_setting.xml</p>
+<p>The available configuration items are as follow.</p>
+<table>
+<thead>
+<tr>
+<th>Item Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>output_debug_log</td>
+<td>Default True. <br> If True, 3335 debug log will be output at communication port. when <strong>uart_log_record</strong> is true, those logs will be stored at disk, by which we can analyse performance issue.</td>
+</tr>
+<tr>
+<td>output_binary_log</td>
+<td>Default True. <br> This must be set to true, or ANLD can't parser some necessary data.</td>
+</tr>
+<tr>
+<td>epo_vendor_id</td>
+<td>Set valid vendor id to enable EPO</td>
+</tr>
+<tr>
+<td>epo_project_name</td>
+<td>Set valid project id to enable EPO</td>
+</tr>
+<tr>
+<td>epo_device_id</td>
+<td>Set valid device id to enable EPO.</td>
+</tr>
+<tr>
+<td>epo_file_path</td>
+<td>Set valid file path to enable EPO</td>
+</tr>
+<tr>
+<td>debug_port</td>
+<td>Default 3335. <br> If this value is larger than 0 , ANLD will listen at 0.0.0.0:xxxx which will accept connection of a tcp client. Factory Command can be send to this port.<br>Set to -1 to disable this port<br><strong>Only enable it when debug or factory test.</strong></td>
+</tr>
+<tr>
+<td>powergps_port</td>
+<td>Default 21121<br>If this value is larger than 0 , ANLD will listen at 0.0.0.0:xxxx which will accept connection of a tcp client. PowerGPS socket use this port<br>Set to -1 to disable this port<br><strong>Only enable it when debug or factory test.</strong></td>
+</tr>
+<tr>
+<td>raw_measurement_support</td>
+<td>Default True. <br> If True, ANLD will parser raw measurement. <br><strong>This Must be set to TRUE, or CTS will failed.</strong></td>
+</tr>
+<tr>
+<td>uart_log_record</td>
+<td>Default True. <br> If True, the uart log will be store at /data/vendor/airoha</td>
+</tr>
+<tr>
+<td>auto_lock_sleep</td>
+<td>Default False.   <br> If True, ANLD will <strong>NOT</strong> send "unlock sleep" to 3335, which let 3335 not enter tickness mode when it is idle.</td>
+</tr>
+<tr>
+<td>auto_download_epo</td>
+<td>Default False.<br>if True, ANLD will Enable auto download epo flow</td>
+</tr>
+<tr>
+<td>wake_duration</td>
+<td>Default 1000.<br>How long will anld keep <strong>wakeup</strong> status after data in or data out.</td>
+</tr>
+<tr>
+<td>need_wakeup_before_send_data</td>
+<td>Default True <br>If use SPI for data transfer, please set this to False.</td>
+</tr>
+</tbody></table>
+<h4 class="atx" id="config-xml-without-build">Config xml without build</h4>
+<p>Developers can change setting without building android and flashing again.</p>
+<ol>
+<li><p>open terminal</p>
+</li>
+<li><pre><code class="fenced-code-block language-bash">adb pull vendor/etc/airoha_config/anld_user_setting.xml <span class="token builtin class-name">.</span></code></pre>
+</li>
+<li><p>modify config</p>
+</li>
+<li><pre><code class="fenced-code-block language-bash">adb root
+adb remount
+adb push ./anld_user_setting.xml vendor/etc/airoha_config/</code></pre>
+</li>
+</ol>
+<h3 class="atx" id="communication-driver">Communication Driver</h3>
+<h4 class="atx" id="select-driver">Select Driver</h4>
+<p>配置文件目录：${source}\vendor\airoha\daemon\anld\platform\inc\anld_customer_config.h</p>
+<pre><code class="fenced-code-block language-C">#define COMMUNICATION_INTERFACE_UART   0
+#define COMMUNICATION_INTERFACE_SPI    1
+#define COMMUNICATION_INTERFACE_SELECT COMMUNICATION_INTERFACE_UART &lt;==</code></pre>
+<h4 class="atx" id="spi-driver">SPI Driver</h4>
+<h5 class="atx" id="spi-read">SPI Read</h5>
+<img width="293" alt="spi read" src="doc/spi_read.png" title="">
+
+<h5 class="atx" id="spi-write">SPI Write</h5>
+<img width="321" alt="spi read" src="doc/spi_write.png" title="">
+
+<h3 class="atx" id="build-gps-firmware-to-image">Build GPS Firmware to Image</h3>
+<p>GPS Firmware binaries are placed in vendor\airoha\daemon\anld\gnss_demo.</p>
+<p><strong>Due to changes in the download flow, Android now only supports UART download.</strong></p>
+<p>The "gnss_demo" folder need to be created manually.</p>
+<p>Then, we use Android.bp to tell the build system to include the specific binary.</p>
+<p>Here is an example.</p>
+<pre><code class="fenced-code-block">prebuilt_etc {
+    name: "gnss_demo.bin",
+    src: "gnss_demo/gnss_demo.bin",
+    sub_dir: "gnss",
+    vendor:true,
+}</code></pre>
+<p>Please add a node for the&nbsp;<code>flash_download.cfg</code>&nbsp;file and also add nodes for all the files listed within it.</p>
+<p>Beside, a <strong>DA binary</strong> is also need for downloading firmware.</p>
+<p>Finally, include all the names of&nbsp;<code>prebuilt_etc</code>&nbsp;in the "requires" node of&nbsp;<code>airoha.hardware.anld</code>.</p>
+<pre><code class="fenced-code-block">    required:[
+        "anld_user_setting.xml",
+        "gnss_config.bin",
+        "gnss_demo.bin",
+        "partition_table.bin",
+        "ag3335_da.bin",
+        "bootloader.bin",
+        "flash_download.cfg",
+    ],</code></pre>
+<h4 class="atx" id="file-list">File List</h4>
+<table>
+<thead>
+<tr>
+<th>Filename</th>
+<th>AG3335</th>
+<th>AG3352</th>
+<th>AG3365</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>flash_download.cfg</td>
+<td>√</td>
+<td>√</td>
+<td>√</td>
+</tr>
+<tr>
+<td>partition_table.bin</td>
+<td>√</td>
+<td>√</td>
+<td>√</td>
+</tr>
+<tr>
+<td>bootloader.bin</td>
+<td>√</td>
+<td>√</td>
+<td>√</td>
+</tr>
+<tr>
+<td>gnss_demo.bin</td>
+<td>√</td>
+<td>√</td>
+<td>√</td>
+</tr>
+<tr>
+<td>gnss_config.bin</td>
+<td>√</td>
+<td>√</td>
+<td>√</td>
+</tr>
+<tr>
+<td>ag3335_da.bin</td>
+<td>√</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ag3352_da.bin</td>
+<td></td>
+<td>√</td>
+<td></td>
+</tr>
+<tr>
+<td>ag3365_da.bin</td>
+<td></td>
+<td></td>
+<td>√</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>ag3335_da.bin is used after GNSS SDK V3.2.2, and it's located at SDK_ROOT/project/ag3335_evk/host_example/host_download_demo_by_airoha_da</p>
+<p>To avoid the issue of a path being too long, it is recommended to shorten the folder's name.</p>
+<p>Extra AG3335_hdl_demo_airoha_da_UART115200_3_20240227.rar and find ag3335_da.bin</p>
+</blockquote>
+<blockquote>
+<p>ag3352_da.bin is used after GNSS SDK V3.2.2, and it's located at SDK_ROOT/project/ag3352_evk/host_example/host_download_demo_by_airoha_da</p>
+<p>To avoid the issue of a path being too long, it is recommended to shorten the folder's name.</p>
+<p>Extra AG3352_hdl_demo_airoha_da_UART115200_3_20240311.rar and find ag3352_da.bin</p>
+</blockquote>
+<blockquote>
+<p>ag3365_da.bin is used after GNSS SDK V3.2.2, and it's located at SDK_ROOT/project/ag3365_evk/host_example/host_download_demo</p>
+<p>To avoid the issue of a path being too long, it is recommended to shorten the folder's name.</p>
+<p>Find ag3365.bin in AG3365_hdl_demo_airoha_da_20240726\AG3365_hdl_demo_airoha_da_UART115200_3</p>
+</blockquote>
+<blockquote>
+<p>For version before GNSS SDK V3.2.2, please contact AIROHA.</p>
+</blockquote>
+<h3 class="atx" id="low-baudrate-support">Low Baudrate Support</h3>
+<p>If some machines only support low baud rates, such as 115200bps, we provide corresponding support. Here are the steps to follow:</p>
+<ol>
+<li><p>First, please disable support_raw_measurement and output_debug_log in the XML files.</p>
+</li>
+<li><p>Remove gnss_app_send_command("002") from the gnss_app_task_main function in gnss_app.c.</p>
+</li>
+<li><p>Then, you can change the baud rate of the GPS firmware in the configuration tool.</p>
+</li>
+<li><p>Finally, update the baudrate in default_platform.cpp.</p>
+</li>
+</ol>
+<pre><code class="fenced-code-block">    mUartComm =
+        new UartVirtualDriver(this, AG3335_UART_DEV, 921600, uartFlowControl);</code></pre>
+<blockquote>
+<p>Please not use the macro named "LOW_BAUD" because it has been <strong>deprecated</strong>.</p>
+</blockquote>
+<h3 class="atx" id="airoha-extgnss-interface">Airoha ExtGnss Interface</h3>
+<blockquote>
+<p>This interface is not included in official release, please contact AIROHA if this interface is needed.</p>
+</blockquote>
+<p>With the Airoha ExtGnss interface, upper-level users can send customized data to the GPS chip.</p>
+<p>To use this interface, firstly, declare it in compatible_matrix.xml</p>
+<pre><code class="fenced-code-block language-xml"><span class="token comment">&lt;!-- hardware\interfaces\compatibility_matrices --&gt;</span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>hal</span> <span class="token attr-name">format</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>hidl<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>name</span><span class="token punctuation">&gt;</span></span>vendor.airoha.hardware.extgnss<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>name</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>version</span><span class="token punctuation">&gt;</span></span>1.0<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>version</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>interface</span><span class="token punctuation">&gt;</span></span>
+            <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>name</span><span class="token punctuation">&gt;</span></span>IExtGnss<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>name</span><span class="token punctuation">&gt;</span></span>
+            <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>instance</span><span class="token punctuation">&gt;</span></span>default<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>instance</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>interface</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>hal</span><span class="token punctuation">&gt;</span></span></code></pre>
+<p>Secondly, export <code>HAS_AIROHA_EXTGNSS</code> before build Android.</p>
+<pre><code class="fenced-code-block language-bash"><span class="token builtin class-name">export</span> <span class="token assign-left variable">HAS_AIROHA_EXTGNSS</span><span class="token operator">=</span><span class="token number">1.0</span></code></pre>
+<p>If it's inconvenient to set the environment variable, we suggest modifying this variable in&nbsp;<code>SDK_ROOT\vendor\airoha\daemon\anld\property_parser.go</code>.</p>
+<pre><code class="fenced-code-block language-go-module">var AirohaExtGnssInterface = "1.0"</code></pre>
+<p>Support version list:</p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Hash</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>hidl_1_0</td>
+<td>Unset</td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="notice">Notice</h3>
+<p>Due to privacy policy, we will release anld_service in <strong>libanldservice.a</strong> , which is compiled for arm64/arm platform, if your project use other platform, please let us know and we will release libs base on specific platform.</p>
+<h3 class="atx" id="faq">FAQ</h3>
+<h4 class="atx" id="canand39t-find-import-andquotandroidsoongetcandquot">can't find import: "android/soong/etc"</h4>
+<p>This issue arises because the older build system did not include the Soong package. Please navigate to <code>vendor\airoha\daemon\anld\property_parser.go</code>.</p>
+<pre><code class="fenced-code-block">// Remove "android/soong/etc"
+import (
+    "android/soong/android"
+    "android/soong/cc"
+    "android/soong/etc" &lt;== Remove this line
+    "fmt"
+    "time"
+)</code></pre>
+<pre><code class="fenced-code-block">func xmlIncludeControl() android.Module {
+    // module := etc.PrebuiltEtcFactory()
+    module := android.PrebuiltEtcFactory() &lt;== Use android.* function to build module.
+    // module.properties.Src
+    android.AddLoadHook(module, xmlIncludeControlProc)
+    return module
+}</code></pre>
+</article>
+</body>
+</html>

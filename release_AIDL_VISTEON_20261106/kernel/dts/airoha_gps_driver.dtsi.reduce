@@ -1,0 +1,14 @@
+/ {
+       airoha_gps_demo:airoha_gps_demo {
+               status = "okay";
+               compatible = "airoha,airoha-gps";
+               pwr-gpios = <&gpio GPIOA_4 GPIO_ACTIVE_HIGH>;
+               wakeup-gps-gpios = <&gpio GPIOA_3 GPIO_ACTIVE_LOW>;
+               wakeup-host-gpios = <&gpio GPIOA_2 GPIO_ACTIVE_HIGH>;
+               pps-gpios = <&gpio GPIOA_1 GPIO_ACTIVE_HIGH>;
+               interrupts-extended = <&gpio_intc 63 IRQ_TYPE_EDGE_RISING>,
+                                     <&gpio_intc 62 IRQ_TYPE_EDGE_RISING>;
+               interrupt-names = "gps", "pps";
+               lock-sleep-ms = <300>; /* must bigger than 0, when set to 0 ,disable wakeup lock */
+       };
+};
